@@ -11,7 +11,7 @@
 
 ### Currently
 
-- 🔧 Working on [docks](https://github.com/DocksDocks/docks) — Claude Code plugin: multi-agent pipeline
+- 🔧 Working on [docks-kit](https://github.com/DocksDocks/docks-kit) — omp (oh-my-pi) tool
   
 ### Contact
 
